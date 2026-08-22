@@ -1,0 +1,52 @@
+{
+  "gpu_before": {
+    "sm_clock_mhz": 210,
+    "sm_max_mhz": 3105,
+    "power_w": 2.78,
+    "temp_c": 46,
+    "util_pct": 1
+  },
+  "gpu_after_load": {
+    "sm_clock_mhz": 210,
+    "sm_max_mhz": 3105,
+    "power_w": 2.6,
+    "temp_c": 50,
+    "util_pct": 3
+  },
+  "gpu_after_warm": {
+    "sm_clock_mhz": 2055,
+    "sm_max_mhz": 3105,
+    "power_w": 19.73,
+    "temp_c": 52,
+    "util_pct": 22
+  },
+  "embed_timings_ms": [
+    1405.01,
+    43.11,
+    36.07,
+    40.79,
+    37.87,
+    42.6,
+    44.24,
+    33.09,
+    46.19,
+    47.34,
+    43.32,
+    39.88,
+    44.39,
+    48.83,
+    42.56,
+    36.49,
+    36.38,
+    56.19,
+    45.29,
+    43.47,
+    35.98,
+    42.28,
+    40.58,
+    52.19,
+    37.97
+  ],
+  "ramp_avg_ms": 312.57,
+  "steady_avg_ms": 42.96
+}

@@ -1,0 +1,15 @@
+{
+  "num_queries": 104,
+  "baseline_strategy_c": {
+    "recall_at_5": 82.69,
+    "mrr": 0.5378
+  },
+  "full_suite": {
+    "recall_at_5": 67.31,
+    "mrr": 0.4969
+  },
+  "delta": {
+    "recall_at_5_diff": -15.38,
+    "mrr_diff": -0.0409
+  }
+}

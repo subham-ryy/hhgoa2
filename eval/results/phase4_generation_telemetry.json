@@ -1,0 +1,12 @@
+{
+  "tier1_qa_cache_latency_ms": 0.0,
+  "tier1_extractive_latency_ms": 0.01,
+  "tier2_generative_latency_ms": 4750.5,
+  "tier1_grounded": true,
+  "tier2_grounded": true,
+  "tier2_citations": [
+    "doc-901",
+    "doc-902"
+  ],
+  "abstention_verified": true
+}

@@ -1,0 +1,932 @@
+{
+  "summary": {
+    "n_queries": 50,
+    "p50_ms": 147.91,
+    "p70_ms": 178.13,
+    "p90_ms": 263.82,
+    "p95_ms": 275.86,
+    "p99_ms": 33339.68
+  },
+  "query_0_cold_start": {
+    "query_idx": 0,
+    "query_text": "कॉर्पोरेशन क्या है?",
+    "query_type": "DESCRIPTION",
+    "char_len": 19,
+    "word_count": 3,
+    "tier": "qa_cache_hit",
+    "qa_cache_hit": true,
+    "fused_top1_score": 1.0,
+    "reported_total_ms": 33339.68,
+    "wall_clock_total_ms": 33339.76,
+    "stage_ms": {
+      "normalize_ms": 1.29,
+      "embed_ms": 33223.56,
+      "qa_cache_ms": 114.69
+    }
+  },
+  "p95_outliers": [
+    {
+      "query_idx": 43,
+      "query_text": "दो बहनों के ब्रंच की कीमत",
+      "query_type": "NUMERIC",
+      "char_len": 25,
+      "word_count": 6,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 275.86,
+      "wall_clock_total_ms": 275.89,
+      "stage_ms": {
+        "normalize_ms": 0.07,
+        "embed_ms": 175.77,
+        "qa_cache_ms": 100.01
+      }
+    },
+    {
+      "query_idx": 40,
+      "query_text": "आपको कितने समय तक कार्ब चक्र लगाना चाहिए",
+      "query_type": "NUMERIC",
+      "char_len": 40,
+      "word_count": 8,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 579.27,
+      "wall_clock_total_ms": 579.29,
+      "stage_ms": {
+        "normalize_ms": 0.06,
+        "embed_ms": 567.2,
+        "qa_cache_ms": 11.99
+      }
+    },
+    {
+      "query_idx": 0,
+      "query_text": "कॉर्पोरेशन क्या है?",
+      "query_type": "DESCRIPTION",
+      "char_len": 19,
+      "word_count": 3,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 33339.68,
+      "wall_clock_total_ms": 33339.76,
+      "stage_ms": {
+        "normalize_ms": 1.29,
+        "embed_ms": 33223.56,
+        "qa_cache_ms": 114.69
+      }
+    }
+  ],
+  "all_queries_ranked": [
+    {
+      "query_idx": 18,
+      "query_text": "स्टबहब टोल फ्री नंबर",
+      "query_type": "NUMERIC",
+      "char_len": 20,
+      "word_count": 4,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 106.66,
+      "wall_clock_total_ms": 106.69,
+      "stage_ms": {
+        "normalize_ms": 0.1,
+        "embed_ms": 96.65,
+        "qa_cache_ms": 9.89
+      }
+    },
+    {
+      "query_idx": 37,
+      "query_text": "कांच के पैनल पर आ रहे तनाव का समाधान किया जा सकता है",
+      "query_type": "DESCRIPTION",
+      "char_len": 52,
+      "word_count": 13,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 110.27,
+      "wall_clock_total_ms": 110.29,
+      "stage_ms": {
+        "normalize_ms": 0.09,
+        "embed_ms": 100.14,
+        "qa_cache_ms": 10.02
+      }
+    },
+    {
+      "query_idx": 15,
+      "query_text": "एक ताज को फिर से बनाने की कीमत कितनी होती है",
+      "query_type": "NUMERIC",
+      "char_len": 44,
+      "word_count": 11,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 112.59,
+      "wall_clock_total_ms": 112.61,
+      "stage_ms": {
+        "normalize_ms": 0.16,
+        "embed_ms": 94.18,
+        "qa_cache_ms": 18.24
+      }
+    },
+    {
+      "query_idx": 17,
+      "query_text": "बाज़ कितनी तेजी से यात्रा करता है",
+      "query_type": "NUMERIC",
+      "char_len": 33,
+      "word_count": 7,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 112.78,
+      "wall_clock_total_ms": 112.93,
+      "stage_ms": {
+        "normalize_ms": 0.1,
+        "embed_ms": 101.39,
+        "qa_cache_ms": 11.28
+      }
+    },
+    {
+      "query_idx": 35,
+      "query_text": "कितने खर्च होते हैं यू.एस.एक्स. गेम्स?",
+      "query_type": "NUMERIC",
+      "char_len": 38,
+      "word_count": 6,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 114.55,
+      "wall_clock_total_ms": 114.57,
+      "stage_ms": {
+        "normalize_ms": 0.08,
+        "embed_ms": 104.16,
+        "qa_cache_ms": 10.29
+      }
+    },
+    {
+      "query_idx": 4,
+      "query_text": "ईमानदारी या सच्चाई की परिभाषा",
+      "query_type": "DESCRIPTION",
+      "char_len": 29,
+      "word_count": 5,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 118.47,
+      "wall_clock_total_ms": 118.5,
+      "stage_ms": {
+        "normalize_ms": 0.08,
+        "embed_ms": 97.14,
+        "qa_cache_ms": 21.24
+      }
+    },
+    {
+      "query_idx": 7,
+      "query_text": "क्या चिकित्सीय मारिजुआना मदत करता है?",
+      "query_type": "DESCRIPTION",
+      "char_len": 37,
+      "word_count": 6,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 120.87,
+      "wall_clock_total_ms": 120.9,
+      "stage_ms": {
+        "normalize_ms": 0.09,
+        "embed_ms": 99.62,
+        "qa_cache_ms": 21.14
+      }
+    },
+    {
+      "query_idx": 14,
+      "query_text": "क्या गंदगी के कारण दाद होता है?",
+      "query_type": "DESCRIPTION",
+      "char_len": 31,
+      "word_count": 7,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 125.65,
+      "wall_clock_total_ms": 125.67,
+      "stage_ms": {
+        "normalize_ms": 0.08,
+        "embed_ms": 89.72,
+        "qa_cache_ms": 35.82
+      }
+    },
+    {
+      "query_idx": 19,
+      "query_text": "सौर शहर के पैनल कितना कि.डब्ल्यू उत्पादन करते हैं",
+      "query_type": "NUMERIC",
+      "char_len": 49,
+      "word_count": 9,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 129.03,
+      "wall_clock_total_ms": 129.06,
+      "stage_ms": {
+        "normalize_ms": 0.07,
+        "embed_ms": 109.86,
+        "qa_cache_ms": 19.09
+      }
+    },
+    {
+      "query_idx": 24,
+      "query_text": "परिवर्तक को परीक्षण पाइप से बदलने की लागत",
+      "query_type": "NUMERIC",
+      "char_len": 41,
+      "word_count": 8,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 130.08,
+      "wall_clock_total_ms": 130.12,
+      "stage_ms": {
+        "normalize_ms": 0.07,
+        "embed_ms": 89.75,
+        "qa_cache_ms": 40.24
+      }
+    },
+    {
+      "query_idx": 20,
+      "query_text": "पहली रक्षा नाक फ़िल्टर बिक्री संख्या",
+      "query_type": "NUMERIC",
+      "char_len": 36,
+      "word_count": 6,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 130.51,
+      "wall_clock_total_ms": 130.55,
+      "stage_ms": {
+        "normalize_ms": 0.07,
+        "embed_ms": 118.69,
+        "qa_cache_ms": 11.73
+      }
+    },
+    {
+      "query_idx": 30,
+      "query_text": "तेल मिश्रित जड़ी-बूटी का संक्षेपण कैसे बनाएं",
+      "query_type": "DESCRIPTION",
+      "char_len": 44,
+      "word_count": 7,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 131.02,
+      "wall_clock_total_ms": 131.04,
+      "stage_ms": {
+        "normalize_ms": 0.07,
+        "embed_ms": 100.75,
+        "qa_cache_ms": 30.18
+      }
+    },
+    {
+      "query_idx": 42,
+      "query_text": "रेडिंग का उच्चतम रिकॉर्ड तापमान",
+      "query_type": "NUMERIC",
+      "char_len": 31,
+      "word_count": 5,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 131.7,
+      "wall_clock_total_ms": 131.73,
+      "stage_ms": {
+        "normalize_ms": 0.16,
+        "embed_ms": 117.17,
+        "qa_cache_ms": 14.35
+      }
+    },
+    {
+      "query_idx": 3,
+      "query_text": "मालवाहक जहाज़ के नीचे की तरफ",
+      "query_type": "DESCRIPTION",
+      "char_len": 28,
+      "word_count": 6,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 133.52,
+      "wall_clock_total_ms": 133.55,
+      "stage_ms": {
+        "normalize_ms": 1.01,
+        "embed_ms": 105.49,
+        "qa_cache_ms": 27.0
+      }
+    },
+    {
+      "query_idx": 36,
+      "query_text": "क्या एक हस्ताक्षरित विनिर्णय को रद्द किया जा सकता है?",
+      "query_type": "DESCRIPTION",
+      "char_len": 53,
+      "word_count": 10,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 135.76,
+      "wall_clock_total_ms": 135.78,
+      "stage_ms": {
+        "normalize_ms": 0.07,
+        "embed_ms": 110.14,
+        "qa_cache_ms": 25.54
+      }
+    },
+    {
+      "query_idx": 26,
+      "query_text": "स्नातक डिग्री की डिग्री के लिए समय की गणना कैसे की जाती है",
+      "query_type": "DESCRIPTION",
+      "char_len": 58,
+      "word_count": 13,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 136.53,
+      "wall_clock_total_ms": 136.55,
+      "stage_ms": {
+        "normalize_ms": 0.12,
+        "embed_ms": 110.71,
+        "qa_cache_ms": 25.68
+      }
+    },
+    {
+      "query_idx": 13,
+      "query_text": "एन.एच.एल. प्लेऑफ़ सीडिंग कैसे काम करती है",
+      "query_type": "DESCRIPTION",
+      "char_len": 41,
+      "word_count": 7,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 137.02,
+      "wall_clock_total_ms": 137.05,
+      "stage_ms": {
+        "normalize_ms": 0.08,
+        "embed_ms": 99.41,
+        "qa_cache_ms": 37.52
+      }
+    },
+    {
+      "query_idx": 12,
+      "query_text": "प्रदूषण के कारण मानव आबादी कैसे बढ़ती है",
+      "query_type": "DESCRIPTION",
+      "char_len": 40,
+      "word_count": 8,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 137.31,
+      "wall_clock_total_ms": 137.34,
+      "stage_ms": {
+        "normalize_ms": 0.15,
+        "embed_ms": 94.65,
+        "qa_cache_ms": 42.49
+      }
+    },
+    {
+      "query_idx": 48,
+      "query_text": "मक्का का भोजन और मक्का का आटा एक जैसा ही है।",
+      "query_type": "DESCRIPTION",
+      "char_len": 44,
+      "word_count": 11,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 137.6,
+      "wall_clock_total_ms": 137.63,
+      "stage_ms": {
+        "normalize_ms": 0.09,
+        "embed_ms": 119.25,
+        "qa_cache_ms": 18.24
+      }
+    },
+    {
+      "query_idx": 23,
+      "query_text": "कैंटालूप को कितने समय तक परिपक्व होना है",
+      "query_type": "NUMERIC",
+      "char_len": 40,
+      "word_count": 8,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 139.32,
+      "wall_clock_total_ms": 139.35,
+      "stage_ms": {
+        "normalize_ms": 0.16,
+        "embed_ms": 93.95,
+        "qa_cache_ms": 45.2
+      }
+    },
+    {
+      "query_idx": 9,
+      "query_text": "कितनी ट्रम्प प्रशासन की जांच चल रही हैं",
+      "query_type": "NUMERIC",
+      "char_len": 39,
+      "word_count": 8,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 142.54,
+      "wall_clock_total_ms": 142.57,
+      "stage_ms": {
+        "normalize_ms": 0.08,
+        "embed_ms": 100.15,
+        "qa_cache_ms": 42.3
+      }
+    },
+    {
+      "query_idx": 2,
+      "query_text": "पोटेशियम में कम खाद्य पदार्थों का चार्ट।",
+      "query_type": "ENTITY",
+      "char_len": 40,
+      "word_count": 7,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 144.44,
+      "wall_clock_total_ms": 144.48,
+      "stage_ms": {
+        "normalize_ms": 0.1,
+        "embed_ms": 106.54,
+        "qa_cache_ms": 37.79
+      }
+    },
+    {
+      "query_idx": 8,
+      "query_text": "फ्रैंक गिफोर्ड ने कितनी महिलाओं से शादी की",
+      "query_type": "NUMERIC",
+      "char_len": 42,
+      "word_count": 8,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 144.71,
+      "wall_clock_total_ms": 144.73,
+      "stage_ms": {
+        "normalize_ms": 0.07,
+        "embed_ms": 106.36,
+        "qa_cache_ms": 38.26
+      }
+    },
+    {
+      "query_idx": 1,
+      "query_text": "रेचल कार्सन ने क्यों एक दायित्व बर्दाश्त करने के लिए लिखा",
+      "query_type": "DESCRIPTION",
+      "char_len": 57,
+      "word_count": 11,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 147.12,
+      "wall_clock_total_ms": 147.17,
+      "stage_ms": {
+        "normalize_ms": 1.03,
+        "embed_ms": 102.52,
+        "qa_cache_ms": 43.54
+      }
+    },
+    {
+      "query_idx": 28,
+      "query_text": "क्या रोब्लॉक्स में पावर रेंजर इवेंट होता था?",
+      "query_type": "DESCRIPTION",
+      "char_len": 44,
+      "word_count": 8,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 147.33,
+      "wall_clock_total_ms": 147.35,
+      "stage_ms": {
+        "normalize_ms": 0.11,
+        "embed_ms": 102.05,
+        "qa_cache_ms": 45.14
+      }
+    },
+    {
+      "query_idx": 16,
+      "query_text": "बैरल ओ स्लाइम क्या है?",
+      "query_type": "DESCRIPTION",
+      "char_len": 22,
+      "word_count": 5,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 147.91,
+      "wall_clock_total_ms": 147.94,
+      "stage_ms": {
+        "normalize_ms": 0.1,
+        "embed_ms": 105.36,
+        "qa_cache_ms": 42.44
+      }
+    },
+    {
+      "query_idx": 38,
+      "query_text": "आधारभूत क्या है जीने में?",
+      "query_type": "DESCRIPTION",
+      "char_len": 25,
+      "word_count": 5,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 148.45,
+      "wall_clock_total_ms": 148.47,
+      "stage_ms": {
+        "normalize_ms": 0.11,
+        "embed_ms": 127.55,
+        "qa_cache_ms": 20.77
+      }
+    },
+    {
+      "query_idx": 11,
+      "query_text": "ज़ेल्स कितने समय तक दूर रहना पड़ता है",
+      "query_type": "NUMERIC",
+      "char_len": 37,
+      "word_count": 8,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 150.89,
+      "wall_clock_total_ms": 150.93,
+      "stage_ms": {
+        "normalize_ms": 0.1,
+        "embed_ms": 107.62,
+        "qa_cache_ms": 43.14
+      }
+    },
+    {
+      "query_idx": 33,
+      "query_text": "आधा कप में कितने औंस होते हैं",
+      "query_type": "NUMERIC",
+      "char_len": 29,
+      "word_count": 7,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 152.64,
+      "wall_clock_total_ms": 152.66,
+      "stage_ms": {
+        "normalize_ms": 0.07,
+        "embed_ms": 100.27,
+        "qa_cache_ms": 52.29
+      }
+    },
+    {
+      "query_idx": 45,
+      "query_text": "कैलिफोर्निया के घरेलू हिंसा के कानून",
+      "query_type": "DESCRIPTION",
+      "char_len": 36,
+      "word_count": 6,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 154.05,
+      "wall_clock_total_ms": 154.07,
+      "stage_ms": {
+        "normalize_ms": 0.08,
+        "embed_ms": 126.31,
+        "qa_cache_ms": 27.65
+      }
+    },
+    {
+      "query_idx": 6,
+      "query_text": "स्ट्रूथर्स शहर स्कूल जिला राज्य संख्या",
+      "query_type": "NUMERIC",
+      "char_len": 38,
+      "word_count": 6,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 155.79,
+      "wall_clock_total_ms": 155.82,
+      "stage_ms": {
+        "normalize_ms": 0.13,
+        "embed_ms": 122.97,
+        "qa_cache_ms": 32.67
+      }
+    },
+    {
+      "query_idx": 5,
+      "query_text": "लिंकन में अब वायुमंडलीय दबाव क्या है?",
+      "query_type": "DESCRIPTION",
+      "char_len": 37,
+      "word_count": 7,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 160.79,
+      "wall_clock_total_ms": 160.81,
+      "stage_ms": {
+        "normalize_ms": 0.09,
+        "embed_ms": 125.39,
+        "qa_cache_ms": 35.28
+      }
+    },
+    {
+      "query_idx": 39,
+      "query_text": "बोनिवा कितना प्रभावी है",
+      "query_type": "DESCRIPTION",
+      "char_len": 23,
+      "word_count": 4,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 168.01,
+      "wall_clock_total_ms": 168.04,
+      "stage_ms": {
+        "normalize_ms": 0.06,
+        "embed_ms": 151.88,
+        "qa_cache_ms": 16.06
+      }
+    },
+    {
+      "query_idx": 27,
+      "query_text": "किन्ना पारस्परिक आदान-प्रदान होता है और इसकी समस्याएं क्या हैं",
+      "query_type": "DESCRIPTION",
+      "char_len": 62,
+      "word_count": 10,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 169.33,
+      "wall_clock_total_ms": 169.36,
+      "stage_ms": {
+        "normalize_ms": 0.07,
+        "embed_ms": 109.48,
+        "qa_cache_ms": 59.77
+      }
+    },
+    {
+      "query_idx": 10,
+      "query_text": "वॉव पर अनुयायियों को कैसे इकट्ठा किया जाए, इसका मार्गदर्शक",
+      "query_type": "DESCRIPTION",
+      "char_len": 58,
+      "word_count": 10,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 170.98,
+      "wall_clock_total_ms": 171.0,
+      "stage_ms": {
+        "normalize_ms": 0.07,
+        "embed_ms": 96.66,
+        "qa_cache_ms": 74.24
+      }
+    },
+    {
+      "query_idx": 22,
+      "query_text": "क्या डेल्टा बैंगलोर के लिए उड़ान भरता है?",
+      "query_type": "DESCRIPTION",
+      "char_len": 41,
+      "word_count": 8,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 178.13,
+      "wall_clock_total_ms": 178.16,
+      "stage_ms": {
+        "normalize_ms": 0.15,
+        "embed_ms": 100.76,
+        "qa_cache_ms": 77.21
+      }
+    },
+    {
+      "query_idx": 32,
+      "query_text": "मूलगामी गर्दन को परिभाषित करें",
+      "query_type": "DESCRIPTION",
+      "char_len": 30,
+      "word_count": 5,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 178.38,
+      "wall_clock_total_ms": 178.41,
+      "stage_ms": {
+        "normalize_ms": 0.18,
+        "embed_ms": 144.55,
+        "qa_cache_ms": 33.63
+      }
+    },
+    {
+      "query_idx": 25,
+      "query_text": "परिभाषा मनमानी है",
+      "query_type": "DESCRIPTION",
+      "char_len": 17,
+      "word_count": 3,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 183.45,
+      "wall_clock_total_ms": 183.49,
+      "stage_ms": {
+        "normalize_ms": 0.07,
+        "embed_ms": 103.08,
+        "qa_cache_ms": 80.29
+      }
+    },
+    {
+      "query_idx": 31,
+      "query_text": "समाजशास्त्र की परिभाषा की संस्कृति",
+      "query_type": "DESCRIPTION",
+      "char_len": 34,
+      "word_count": 5,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 187.69,
+      "wall_clock_total_ms": 187.74,
+      "stage_ms": {
+        "normalize_ms": 0.07,
+        "embed_ms": 98.41,
+        "qa_cache_ms": 89.2
+      }
+    },
+    {
+      "query_idx": 46,
+      "query_text": "एक 'एक्सेल शीट' कैसे प्रिंट करें",
+      "query_type": "DESCRIPTION",
+      "char_len": 32,
+      "word_count": 6,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 189.35,
+      "wall_clock_total_ms": 189.38,
+      "stage_ms": {
+        "normalize_ms": 0.06,
+        "embed_ms": 174.45,
+        "qa_cache_ms": 14.83
+      }
+    },
+    {
+      "query_idx": 47,
+      "query_text": "डेथ हेड यूनिट्स की परिभाषा",
+      "query_type": "DESCRIPTION",
+      "char_len": 26,
+      "word_count": 5,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 194.97,
+      "wall_clock_total_ms": 194.99,
+      "stage_ms": {
+        "normalize_ms": 0.06,
+        "embed_ms": 180.09,
+        "qa_cache_ms": 14.8
+      }
+    },
+    {
+      "query_idx": 21,
+      "query_text": "विंडोज 8 पर स्पष्ट डेस्कटॉप आइकन कैसे प्राप्त करें",
+      "query_type": "DESCRIPTION",
+      "char_len": 50,
+      "word_count": 9,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 196.24,
+      "wall_clock_total_ms": 196.26,
+      "stage_ms": {
+        "normalize_ms": 0.11,
+        "embed_ms": 104.13,
+        "qa_cache_ms": 91.99
+      }
+    },
+    {
+      "query_idx": 29,
+      "query_text": "जलवायु मौसम का अध्ययन",
+      "query_type": "DESCRIPTION",
+      "char_len": 21,
+      "word_count": 4,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 201.24,
+      "wall_clock_total_ms": 201.27,
+      "stage_ms": {
+        "normalize_ms": 0.07,
+        "embed_ms": 119.89,
+        "qa_cache_ms": 81.27
+      }
+    },
+    {
+      "query_idx": 44,
+      "query_text": "मैट लॉयर एक साल में कितना कमाता है",
+      "query_type": "NUMERIC",
+      "char_len": 34,
+      "word_count": 8,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 214.0,
+      "wall_clock_total_ms": 214.03,
+      "stage_ms": {
+        "normalize_ms": 0.08,
+        "embed_ms": 177.84,
+        "qa_cache_ms": 36.07
+      }
+    },
+    {
+      "query_idx": 41,
+      "query_text": "स्टाई कारण होता है",
+      "query_type": "DESCRIPTION",
+      "char_len": 18,
+      "word_count": 4,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 227.34,
+      "wall_clock_total_ms": 227.37,
+      "stage_ms": {
+        "normalize_ms": 0.07,
+        "embed_ms": 214.22,
+        "qa_cache_ms": 13.04
+      }
+    },
+    {
+      "query_idx": 34,
+      "query_text": "कार्यदिवस को परिभाषित करें।",
+      "query_type": "DESCRIPTION",
+      "char_len": 27,
+      "word_count": 4,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 263.82,
+      "wall_clock_total_ms": 263.84,
+      "stage_ms": {
+        "normalize_ms": 0.07,
+        "embed_ms": 108.81,
+        "qa_cache_ms": 154.93
+      }
+    },
+    {
+      "query_idx": 49,
+      "query_text": "क्या बुनियादी है?",
+      "query_type": "DESCRIPTION",
+      "char_len": 17,
+      "word_count": 3,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 264.74,
+      "wall_clock_total_ms": 264.76,
+      "stage_ms": {
+        "normalize_ms": 0.07,
+        "embed_ms": 147.95,
+        "qa_cache_ms": 116.71
+      }
+    },
+    {
+      "query_idx": 43,
+      "query_text": "दो बहनों के ब्रंच की कीमत",
+      "query_type": "NUMERIC",
+      "char_len": 25,
+      "word_count": 6,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 275.86,
+      "wall_clock_total_ms": 275.89,
+      "stage_ms": {
+        "normalize_ms": 0.07,
+        "embed_ms": 175.77,
+        "qa_cache_ms": 100.01
+      }
+    },
+    {
+      "query_idx": 40,
+      "query_text": "आपको कितने समय तक कार्ब चक्र लगाना चाहिए",
+      "query_type": "NUMERIC",
+      "char_len": 40,
+      "word_count": 8,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 579.27,
+      "wall_clock_total_ms": 579.29,
+      "stage_ms": {
+        "normalize_ms": 0.06,
+        "embed_ms": 567.2,
+        "qa_cache_ms": 11.99
+      }
+    },
+    {
+      "query_idx": 0,
+      "query_text": "कॉर्पोरेशन क्या है?",
+      "query_type": "DESCRIPTION",
+      "char_len": 19,
+      "word_count": 3,
+      "tier": "qa_cache_hit",
+      "qa_cache_hit": true,
+      "fused_top1_score": 1.0,
+      "reported_total_ms": 33339.68,
+      "wall_clock_total_ms": 33339.76,
+      "stage_ms": {
+        "normalize_ms": 1.29,
+        "embed_ms": 33223.56,
+        "qa_cache_ms": 114.69
+      }
+    }
+  ]
+}

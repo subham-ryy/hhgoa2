@@ -1,0 +1,30 @@
+{
+  "n_queries": 50,
+  "warmup_ms": 1465.6,
+  "transport": "gRPC (port 6334, prefer_grpc=True)",
+  "device": "cuda",
+  "gpu_state_before": "2055, 12.94",
+  "gpu_state_after": "2055, 17.27",
+  "full_pipeline": {
+    "p50_ms": 42.3,
+    "p70_ms": 44.7,
+    "p90_ms": 55.4,
+    "p99_ms": 63.7,
+    "max_ms": 63.7
+  },
+  "retrieval_core": {
+    "p50_ms": 38.5,
+    "p70_ms": 40.8,
+    "p90_ms": 49.5
+  },
+  "embed_ms": {
+    "p50_ms": 38.5,
+    "p70_ms": 40.8,
+    "p90_ms": 49.5
+  },
+  "qa_cache_ms": {
+    "p50_ms": 3.2,
+    "p70_ms": 3.8,
+    "p90_ms": 6.1
+  }
+}

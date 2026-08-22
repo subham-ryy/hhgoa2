@@ -1,0 +1,72 @@
+{
+  "client_init_ms": 681.86,
+  "model_used": "gemini-3.6-flash",
+  "runs": [
+    {
+      "prompt_build_ms": 0.012800097465515137,
+      "config_build_ms": 13.509000185877085,
+      "api_total_ms": 3173.796799965203,
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "success",
+          "api_call_ms": 3169.0,
+          "attempt_total_ms": 3173.65,
+          "raw_text_len": 288
+        }
+      ],
+      "post_process_ms": 0.004299916326999664,
+      "total_e2e_ms": 3187.326400075108,
+      "prompt_char_length": 1066,
+      "answer": "चंद्रयान-3 मिशन 14 जुलाई 2023 को लॉन्च हुआ था और 23 अगस्त 2023 को इसने चंद्रमा पर लैंडिंग की।",
+      "citations": [
+        "doc-901",
+        "doc-902"
+      ]
+    },
+    {
+      "prompt_build_ms": 0.01610000617802143,
+      "config_build_ms": 0.1414001453667879,
+      "api_total_ms": 3520.3877000603825,
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "success",
+          "api_call_ms": 3519.04,
+          "attempt_total_ms": 3519.89,
+          "raw_text_len": 304
+        }
+      ],
+      "post_process_ms": 0.015900004655122757,
+      "total_e2e_ms": 3520.5675000324845,
+      "prompt_char_length": 1066,
+      "answer": "चंद्रयान-3 को 14 जुलाई 2023 को लॉन्च किया गया था और इसने 23 अगस्त 2023 को चंद्रमा पर सफल सॉफ्ट लैंडिंग की।",
+      "citations": [
+        "doc-901",
+        "doc-902"
+      ]
+    },
+    {
+      "prompt_build_ms": 0.02329982817173004,
+      "config_build_ms": 0.08950009942054749,
+      "api_total_ms": 14844.085700111464,
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "success",
+          "api_call_ms": 14842.36,
+          "attempt_total_ms": 14843.5,
+          "raw_text_len": 251
+        }
+      ],
+      "post_process_ms": 0.01750001683831215,
+      "total_e2e_ms": 14844.224500004202,
+      "prompt_char_length": 1066,
+      "answer": "चंद्रयान-3 14 जुलाई 2023 को लॉन्च हुआ था और 23 अगस्त 2023 को चंद्रमा पर लैंड हुआ था।",
+      "citations": [
+        "doc-901",
+        "doc-902"
+      ]
+    }
+  ]
+}

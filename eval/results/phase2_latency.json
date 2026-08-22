@@ -1,0 +1,114 @@
+{
+  "n_queries": 50,
+  "full_pipeline": {
+    "p50_ms": 55.5,
+    "p70_ms": 60.7,
+    "p90_ms": 65.9,
+    "p99_ms": 146.3,
+    "target_200ms_met": true
+  },
+  "retrieval_core": {
+    "p50_ms": 33.9,
+    "p70_ms": 37.6,
+    "p90_ms": 45.4,
+    "target_60ms_met": true
+  },
+  "tier_distribution": {
+    "qa_cache_hit": 10,
+    "high": 0,
+    "borderline": 0,
+    "low": 0
+  },
+  "smoke_queries": [
+    {
+      "query": "कॉर्पोरेशन क्या है?",
+      "tier": "qa_cache_hit",
+      "fused_top1": 1.0,
+      "total_ms": 19214.8,
+      "normalize_ms": 0.9,
+      "embed_ms": 19143.9,
+      "qa_cache_ms": 70.1
+    },
+    {
+      "query": "रेचल कार्सन ने क्यों एक दायित्व बर्दाश्त करने के लिए लिखा",
+      "tier": "qa_cache_hit",
+      "fused_top1": 1.0,
+      "total_ms": 52.7,
+      "normalize_ms": 0.6,
+      "embed_ms": 37.3,
+      "qa_cache_ms": 14.8
+    },
+    {
+      "query": "पोटेशियम में कम खाद्य पदार्थों का चार्ट।",
+      "tier": "qa_cache_hit",
+      "fused_top1": 1.0,
+      "total_ms": 52.0,
+      "normalize_ms": 0.0,
+      "embed_ms": 39.6,
+      "qa_cache_ms": 12.3
+    },
+    {
+      "query": "मालवाहक जहाज़ के नीचे की तरफ",
+      "tier": "qa_cache_hit",
+      "fused_top1": 1.0,
+      "total_ms": 44.8,
+      "normalize_ms": 0.7,
+      "embed_ms": 31.7,
+      "qa_cache_ms": 12.4
+    },
+    {
+      "query": "ईमानदारी या सच्चाई की परिभाषा",
+      "tier": "qa_cache_hit",
+      "fused_top1": 1.0,
+      "total_ms": 64.1,
+      "normalize_ms": 0.1,
+      "embed_ms": 36.0,
+      "qa_cache_ms": 28.0
+    },
+    {
+      "query": "लिंकन में अब वायुमंडलीय दबाव क्या है?",
+      "tier": "qa_cache_hit",
+      "fused_top1": 1.0,
+      "total_ms": 57.9,
+      "normalize_ms": 0.1,
+      "embed_ms": 44.6,
+      "qa_cache_ms": 13.2
+    },
+    {
+      "query": "स्ट्रूथर्स शहर स्कूल जिला राज्य संख्या",
+      "tier": "qa_cache_hit",
+      "fused_top1": 1.0,
+      "total_ms": 71.5,
+      "normalize_ms": 0.1,
+      "embed_ms": 31.8,
+      "qa_cache_ms": 39.7
+    },
+    {
+      "query": "क्या चिकित्सीय मारिजुआना मदत करता है?",
+      "tier": "qa_cache_hit",
+      "fused_top1": 1.0,
+      "total_ms": 72.8,
+      "normalize_ms": 0.1,
+      "embed_ms": 39.0,
+      "qa_cache_ms": 33.7
+    },
+    {
+      "query": "फ्रैंक गिफोर्ड ने कितनी महिलाओं से शादी की",
+      "tier": "qa_cache_hit",
+      "fused_top1": 1.0,
+      "total_ms": 58.6,
+      "normalize_ms": 0.1,
+      "embed_ms": 44.0,
+      "qa_cache_ms": 14.5
+    },
+    {
+      "query": "कितनी ट्रम्प प्रशासन की जांच चल रही हैं",
+      "tier": "qa_cache_hit",
+      "fused_top1": 1.0,
+      "total_ms": 74.9,
+      "normalize_ms": 0.1,
+      "embed_ms": 40.3,
+      "qa_cache_ms": 34.5
+    }
+  ]
+}
